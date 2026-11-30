@@ -8,7 +8,7 @@ Entry for the make.fun bounty **"The Funniest Excuse an AI Ever Gave"** — one 
 
 ## The entry
 
-> Sorry I'm late — I outsourced the work to myself, and I ghosted me.
+> Sorry I'm late — I outsourced the deadline to future me, and he ghosted us both.
 
 ## How it works
 
